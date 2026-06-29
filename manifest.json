@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "agid-index-repository-manifest-v0.1",
+  "repository": "agid-oceania-oceania-index",
+  "kind": "region-index",
+  "owner": "dawnportinfo-design",
+  "canonicalContinent": "oceania",
+  "region": "oceania",
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-oceania-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T04:38:23.701Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-au",
+      "kind": "country-parent",
+      "countryCode": "AU",
+      "countryName": "Australia",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-nz",
+      "kind": "country-parent",
+      "countryCode": "NZ",
+      "countryName": "New Zealand",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-pg",
+      "kind": "country-parent",
+      "countryCode": "PG",
+      "countryName": "Papua New Guinea",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-fj",
+      "kind": "country-parent",
+      "countryCode": "FJ",
+      "countryName": "Fiji",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-vu",
+      "kind": "country-parent",
+      "countryCode": "VU",
+      "countryName": "Vanuatu",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-sb",
+      "kind": "country-parent",
+      "countryCode": "SB",
+      "countryName": "Solomon Islands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-nc",
+      "kind": "country-parent",
+      "countryCode": "NC",
+      "countryName": "New Caledonia",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ws",
+      "kind": "country-parent",
+      "countryCode": "WS",
+      "countryName": "Samoa",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ki",
+      "kind": "country-parent",
+      "countryCode": "KI",
+      "countryName": "Kiribati",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-to",
+      "kind": "country-parent",
+      "countryCode": "TO",
+      "countryName": "Tonga",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-fm",
+      "kind": "country-parent",
+      "countryCode": "FM",
+      "countryName": "Micronesia",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-pw",
+      "kind": "country-parent",
+      "countryCode": "PW",
+      "countryName": "Palau",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-mh",
+      "kind": "country-parent",
+      "countryCode": "MH",
+      "countryName": "Marshall Islands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-tv",
+      "kind": "country-parent",
+      "countryCode": "TV",
+      "countryName": "Tuvalu",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-nr",
+      "kind": "country-parent",
+      "countryCode": "NR",
+      "countryName": "Nauru",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-gu",
+      "kind": "country-parent",
+      "countryCode": "GU",
+      "countryName": "Guam",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-mp",
+      "kind": "country-parent",
+      "countryCode": "MP",
+      "countryName": "Northern Mariana Islands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-as",
+      "kind": "country-parent",
+      "countryCode": "AS",
+      "countryName": "American Samoa",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ck",
+      "kind": "country-parent",
+      "countryCode": "CK",
+      "countryName": "Cook Islands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-pf",
+      "kind": "country-parent",
+      "countryCode": "PF",
+      "countryName": "French Polynesia",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-um",
+      "kind": "country-parent",
+      "countryCode": "UM",
+      "countryName": "United States Minor Outlying Islands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    }
+  ]
+}
